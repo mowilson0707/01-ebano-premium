@@ -1,0 +1,1 @@
+{"name":"01-ebano-premium","version":"1.0.0","private":true,"engines":{"node":">=20"},"scripts":{"start":"node --env-file=.env server.js"}}
